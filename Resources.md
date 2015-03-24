@@ -1,3 +1,5 @@
 [Bootstrap get started](http://www.w3schools.com/bootstrap/bootstrap_get_started.asp)
 
-[NeverEndingStory Page](http://neverendingstory.meteor.com/)
+[Neverending Story Web Page](http://neverendingstory.meteor.com/)
+
+[Neverending Story GitHub Page](https://github.com/ericrius1/Neverending-Story/)
