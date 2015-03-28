@@ -2,6 +2,10 @@
 1.    **guests**: login, register buttons and a featured community
 1.    **users**: username (link to profile), create community, communities, logout, add post buttons and a featured community.
 
+### login.php, login_check.php, register.php, register_check.php, logout.php
+1.    login&register related actions
+1.    login and register has forms. when submitted *_check.php is called.
+
 ### show_featured_community.php
 1.    featured communities (bring one random public community, print description etc)
 
@@ -17,9 +21,9 @@
 1.    show posts
 1.    show total post count, comment count, number of post upvotes received, number of comment upvotes received **(gamification)**
 
-### create_community.php
+### create_community.php, create_community_check.php
 1.    available only for users (guests will be redirected into index)
-1.    form to create a community
+1.    form to create a community (submitted to _check.php)
 
 ### show_community.php?comm_id=123123
 1.    available only for users (guests will be redirected into index)
@@ -39,12 +43,15 @@
 1.    upvote buttons for comments
 1.    input for new comment
 
-### create_post.php
+### create_post.php, create_post_check.php
 1.    available only for users (guests will be redirected into index)
 1.    if user is in zero communities, redirect to index with an error message.
 1.    there will be dropdown for communities, populated by names of communities user is a member of.
+1.    form for a post will be seen (submitted to _check.php)
 
-### join_requests.php?comm_id=123
+### show_requests.php?comm_id=123, show_requests_approve.php?comm_id=123&user_id=123, show_requests_delete?comm_id=123, user_id=123
 1.    available only for users (guests will be redirected into index)
 1.    available only for admins of given community (users will be redirected into show_community.php?comm_id=123)
 1.    list outstanding requests > approve / reject
+1.    when a request is approved show_requests_approve.php?comm_id=123&user_id=123 will be called
+1.    when a request is deleted show_requests_delete.php?comm_id=123&user_id=123 will be called
