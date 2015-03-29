@@ -25,7 +25,7 @@
 1.    available only for users (guests will be redirected into index)
 1.    form to create a community (submitted to _check.php)
 
-### show_community.php?comm_id=123123
+### show_community.php?comm_id=123123, join.php?comm_id=123123
 1.    available only for users (guests will be redirected into index)
 1.    if it's a private community, we'll check whether user is already in the community. if not, posts will be hidden.
 1.    public > join button (unless already joined)
